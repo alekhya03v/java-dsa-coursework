@@ -1,15 +1,18 @@
 # Java & DSA Coursework
 
-Consolidated archive of IIT Delhi **COL106** (Data Structures & Algorithms) Java projects copied verbatim from my earlier standalone repositories.
+Java data structures and algorithms projects written for IIT Delhi's COL106 course.
 
-## Contents
+## Projects inside
 
-| Folder | Description | Primary Stack |
-|---|---|---|
-| [`dscoin-cryptocurrency/`](dscoin-cryptocurrency/) | DSCoin blockchain simulation (honest/malicious chains, Merkle tree, SHA-256, transaction queues, moderator & members) with COL106 spec PDFs | Java |
-| [`restaurants-nearby/`](restaurants-nearby/) | COL106 Module 6 Java assignment with sample I/O fixtures | Java |
+- [dscoin-cryptocurrency](dscoin-cryptocurrency/): Implements a simplified blockchain (`DSCoin`) in Java with honest and malicious chains, SHA-256 hashing, Merkle trees, transaction queues, members, and a moderator, along with the problem PDFs.
+- [restaurants-nearby](restaurants-nearby/): COL106 Module 6 Java assignment with sample input and output fixtures.
 
-## Notes
+## Concepts covered
 
-- Preserved verbatim from the original standalone repositories as a unified coursework archive.
-- For recent Java / Spring Boot backend services, see [`spring-boot-auth-service`](https://github.com/alekhya03v/spring-boot-auth-service) and [`spring-boot-ecommerce-backend`](https://github.com/alekhya03v/spring-boot-ecommerce-backend).
+- Hashing, Merkle trees, and linked block validation
+- Queues, custom exceptions, and simulation drivers in Java
+- Graph/location lookup logic tested against sample I/O
+
+## Related work
+
+- For Spring Boot backend services, see [spring-boot-auth-service](https://github.com/alekhya03v/spring-boot-auth-service) and [spring-boot-ecommerce-backend](https://github.com/alekhya03v/spring-boot-ecommerce-backend).
